@@ -2,7 +2,7 @@
   description = "GNOME Software plugin for Modulix-OS (nix packages, modules, plugins)";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     flake-utils.url = "github:numtide/flake-utils";
   };
 
@@ -17,7 +17,7 @@
 
         plugin = pkgs.stdenv.mkDerivation {
           pname = "gnome-software-plugin-modulix";
-          version = "1.0.1";
+          version = "1.0.2";
           src = ./.;
 
           nativeBuildInputs = [
